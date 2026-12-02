@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:45",
+ "updated": "2026-12-02T09:47",
  "parts": [
   {
    "id": 55,
@@ -1067,7 +1067,7 @@
    "category": "valve",
    "category_label": "Valves",
    "price": 56.25,
-   "qty": 12,
+   "qty": 11,
    "image": "https://res.cloudinary.com/heritageplus/c_lpad,h_800,w_800,q_auto/v1/image/SWBSW35720_0.png",
    "photos": [],
    "buy_url": "https://buy.stripe.com/cNi28s8Ar2b0eNIbwYffy1r"
