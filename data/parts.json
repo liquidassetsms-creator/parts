@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:43",
+ "updated": "2026-12-21T14:47",
  "parts": [
   {
    "id": 55,
@@ -648,40 +648,6 @@
    "buy_url": "https://buy.stripe.com/4gM5kEg2T5ncaxs7gIffy1d"
   },
   {
-   "id": 28,
-   "kind": "new",
-   "condition": "new",
-   "as_is": false,
-   "title": "Pentair IntelliFlo3 VSF Variable 3 hp 208 to 230V Pool Pump",
-   "description": "",
-   "brand": "Pentair",
-   "part": "011076",
-   "category": "pump",
-   "category_label": "Pumps",
-   "price": 2567.4,
-   "qty": 1,
-   "image": "https://res.cloudinary.com/heritageplus/c_lpad,h_800,w_800,q_auto/v1/image/PEN011076_0.png",
-   "photos": [],
-   "buy_url": "https://buy.stripe.com/aFaeVedULeXMcFAfNeffy0b"
-  },
-  {
-   "id": 3,
-   "kind": "new",
-   "condition": "new",
-   "as_is": false,
-   "title": "Pentair SuperFlo VS 2.2HP pump",
-   "description": "",
-   "brand": "Pentair",
-   "part": "342002",
-   "category": "pump",
-   "category_label": "Pumps",
-   "price": 1857.21,
-   "qty": 1,
-   "image": "https://res.cloudinary.com/heritageplus/c_lpad,h_800,w_800,q_auto/v1/image/PEN342002_0.png",
-   "photos": [],
-   "buy_url": "https://buy.stripe.com/fZudRadUL5nc5d80Skffy02"
-  },
-  {
    "id": 62,
    "kind": "new",
    "condition": "new",
@@ -816,23 +782,6 @@
    "image": "https://res.cloudinary.com/heritageplus/c_lpad,h_800,w_800,q_auto/v1/image/HPPSP32950VSP_0.png",
    "photos": [],
    "buy_url": "https://buy.stripe.com/5kQ14o4kbg1Q9toasUffy0y"
-  },
-  {
-   "id": 113,
-   "kind": "new",
-   "condition": "new",
-   "as_is": false,
-   "title": "WhisperFlo\u00ae VST Variable Speed Pump 115/208-230V",
-   "description": "",
-   "brand": "Pentair",
-   "part": "011533",
-   "category": "pump",
-   "category_label": "Pumps",
-   "price": 2179.47,
-   "qty": 1,
-   "image": "https://res.cloudinary.com/heritageplus/c_lpad,h_800,w_800,q_auto/v1/image/PEN011533_0.png",
-   "photos": [],
-   "buy_url": "https://buy.stripe.com/bJefZi4kbdTIgVQfNeffy0E"
   },
   {
    "id": 95,
